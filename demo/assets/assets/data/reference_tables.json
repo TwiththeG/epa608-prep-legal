@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 1,
+  "tables": [
+    {
+      "id": "evacuation_levels",
+      "title": "Required Evacuation Levels (Table 1 & Small Appliances)",
+      "subtitle": "40 CFR 82.156 mandatory vacuum & recovery standards before opening or disposing of appliances",
+      "section": "all",
+      "isFree": true,
+      "headers": [
+        "Appliance Type & Charge Size",
+        "Recovery Unit Mfg. Before Nov 15, 1993",
+        "Recovery Unit Mfg. On/After Nov 15, 1993",
+        "Key Field Rule"
+      ],
+      "rows": [
+        [
+          "Small Appliance (<=5 lb), Operating Compressor",
+          "80% recovery OR 4 in. Hg vacuum",
+          "90% recovery OR 4 in. Hg vacuum",
+          "Factory-charged, hermetically sealed (40 CFR 82.156(b))"
+        ],
+        [
+          "Small Appliance (<=5 lb), Non-Operating Compressor",
+          "80% recovery OR 4 in. Hg vacuum",
+          "80% recovery OR 4 in. Hg vacuum",
+          "Use both high- & low-side access or heat/tap compressor"
+        ],
+        [
+          "Very High-Pressure Appliance (>355 psia @ 104°F)",
+          "0 in. Hg (0 psig)",
+          "0 in. Hg (0 psig)",
+          "Examples: R-13, R-23, R-503, R-508B (critical temp <104°F)"
+        ],
+        [
+          "High-Pressure Appliance (<200 lb full charge)",
+          "0 in. Hg (0 psig)",
+          "0 in. Hg (0 psig)",
+          "170–355 psia @ 104°F (R-22, R-410A, R-32, R-454B, R-407C)"
+        ],
+        [
+          "High-Pressure Appliance (>=200 lb full charge)",
+          "4 in. Hg vacuum",
+          "10 in. Hg vacuum",
+          "Applies to appliance or isolated component >=200 lb"
+        ],
+        [
+          "Medium-Pressure Appliance (<200 lb full charge)",
+          "4 in. Hg vacuum",
+          "10 in. Hg vacuum",
+          "45–170 psia @ 104°F (R-12, R-134a, R-124, R-500, R-1234yf)"
+        ],
+        [
+          "Medium-Pressure Appliance (>=200 lb full charge)",
+          "4 in. Hg vacuum",
+          "15 in. Hg vacuum",
+          "Applies to appliance or isolated component >=200 lb"
+        ],
+        [
+          "Low-Pressure Appliance (<45 psia @ 104°F)",
+          "25 mm Hg absolute",
+          "25 mm Hg absolute",
+          "~29.0 in. Hg vac (R-11, R-123, R-113, R-245fa, R-1233zd(E))"
+        ],
+        [
+          "Non-Major Repair (Med/High Pressure)",
+          "0 psig max before opening",
+          "0 psig max before opening",
+          "Not removing compressor/condenser/evaporator/aux coil"
+        ],
+        [
+          "Leaking Component (Cannot Hold Vacuum)",
+          "Lowest attainable (<=0 psig)",
+          "Lowest attainable (<=0 psig)",
+          "Isolate non-leaking sections & evacuate them to Table 1"
+        ]
+      ],
+      "keyNote": "The November 15, 1993 date always refers to the manufacture date of the recovery/recycling equipment—never the age of the HVAC/R appliance. All gauge vacuum values are relative to standard atmospheric pressure (29.92 in. Hg)."
+    },
+    {
+      "id": "leak_repair_thresholds",
+      "title": "Leak Repair Thresholds & 2026 AIM Act Updates",
+      "subtitle": "Comparison of 40 CFR 82.157 (Section 608) and 40 CFR Part 84 Subpart C (AIM Act ER&R, eff. Jan 1, 2026)",
+      "section": "all",
+      "isFree": true,
+      "headers": [
+        "Regulatory Requirement",
+        "Section 608 (40 CFR 82.157)",
+        "AIM Act ER&R (40 CFR Part 84 Subpart C)",
+        "Compliance Action & Deadline"
+      ],
+      "rows": [
+        [
+          "Full Charge Applicability Threshold",
+          ">=50 lb of ODS or regulated substitute",
+          ">=15 lb of HFC or substitute with GWP > 53 (eff. Jan 1, 2026)",
+          "Residential & light-commercial AC/HP excluded from Part 84 leak repair"
+        ],
+        [
+          "Industrial Process Refrigeration (IPR)",
+          "30% annual leak rate",
+          "30% annual leak rate",
+          "Repair within 30 days (120 days if industrial process shutdown required)"
+        ],
+        [
+          "Commercial Refrigeration (CR)",
+          "20% annual leak rate",
+          "20% annual leak rate",
+          "Repair within 30 days; initial & follow-up verification tests required"
+        ],
+        [
+          "Comfort Cooling & Other Covered Appliances",
+          "10% annual leak rate",
+          "10% annual leak rate",
+          "Repair within 30 days; verify repair before returning to full operation"
+        ],
+        [
+          "Periodic Leak Inspections (After Trigger)",
+          "Quarterly (>=500 lb CR/IPR); Annual (50–<500 lb or Comfort)",
+          "Quarterly (>=500 lb CR/IPR); Annual (15–<500 lb or Comfort)",
+          "Waived if continuously monitored by annually audited ALD system"
+        ],
+        [
+          "Automatic Leak Detection (ALD) Systems",
+          "Optional alternative to periodic manual inspections",
+          "Mandatory for CR & IPR >=1,500 lb (GWP > 53) under 40 CFR 84.108",
+          "New units: within 30 days (eff. Jan 1, 2026); Existing (2017–2025): by Jan 1, 2027"
+        ],
+        [
+          "Chronically Leaking Appliance Report",
+          ">=125% of full charge lost in a calendar year",
+          ">=125% of full charge lost in a calendar year",
+          "Submit written report to EPA by March 1 of the following year"
+        ],
+        [
+          "Retrofit or Retirement Plan",
+          "Required if leaks cannot be repaired within 30 days",
+          "Required if leaks cannot be repaired within 30 days",
+          "Develop plan within 30 days; complete retrofit/retirement within 1 year"
+        ],
+        [
+          "Recordkeeping Retention",
+          "Minimum 3 years (service, charge, leak calc, verifications)",
+          "Minimum 3 years (plus batch reclaim & ALD audit records)",
+          "Must be maintained by owner/operator & technicians providing service"
+        ]
+      ],
+      "keyNote": "Calculate the leak rate every time refrigerant is added (except new installs, retrofits, or documented seasonal variances) using either the Annualizing Method or the Rolling Average Method consistently."
+    },
+    {
+      "id": "a2l_safety_rules",
+      "title": "A2L Mildly Flammable Refrigerant Safety & Handling",
+      "subtitle": "ASHRAE Standard 34, ASHRAE Standard 15, UL 60335-2-40, and AHRI Guideline N field essentials",
+      "section": "core",
+      "isFree": true,
+      "headers": [
+        "Safety Category",
+        "Exact Technical Standard / Specification",
+        "Field Practice & Compliance Requirement"
+      ],
+      "rows": [
+        [
+          "ASHRAE 34 'A2L' Criteria",
+          "Class A (OEL >=400 ppm); 2L: LFL >0.10 kg/m³, HOC <19,000 kJ/kg, Burning Velocity <=10 cm/s",
+          "Lower toxicity & mildly flammable; slow flame propagation, higher ignition energy than A3 hydrocarbons"
+        ],
+        [
+          "Common HVAC/R A2L Refrigerants",
+          "R-32 (GWP 675), R-454B (GWP 466), R-454A (GWP 239), R-454C (GWP 148), R-1234yf (GWP 4)",
+          "All meet EPA AIM Act <700 GWP limit for 2025–2026 residential/light-commercial AC & heat pumps"
+        ],
+        [
+          "Cylinder Color & Markings (AHRI Guideline N)",
+          "Uniform Silk Gray body (RAL 7044) with prominent RED band around cylinder shoulder/top",
+          "Red band warns of flammability; never rely on legacy tank colors—always verify printed label & DOT stamp"
+        ],
+        [
+          "Cylinder Valve Threads & Relief",
+          "Left-Hand (LH) outlet threads (e.g., CGA-164 / CGA-166 1/4\" LH flare) + resettable pressure relief valve",
+          "Prevents accidental connection to standard right-hand A1 hoses; never use disposable rupture-disc A1 tanks"
+        ],
+        [
+          "Recovery & Vacuum Equipment",
+          "Spark-free, A2L-rated recovery machines & vacuum pumps (brushless DC motors, sealed relays/switches)",
+          "Do NOT use legacy non-rated sparking recovery units or vacuum pumps; exhaust vented outdoors/safe zone"
+        ],
+        [
+          "Refrigerant Detection System (RDS)",
+          "Triggers mitigation at <=25% LFL; sensor response time <=30 seconds (UL 60335-2-40 / ASHRAE 15)",
+          "Energizes indoor blower to dilute vapor, shuts off compressor & de-energizes potential ignition sources"
+        ],
+        [
+          "Leak Testing & Brazing Prep",
+          "Purge with dry OFN (oxygen-free nitrogen) before brazing; use A2L-certified electronic leak detector",
+          "Never braze with A2L present; never use compressed air/oxygen; evacuate & purge with dry nitrogen first"
+        ],
+        [
+          "Charging & Blending Rules",
+          "R-454A/B/C are zeotropic blends (small glide); R-32 & R-1234yf are single-component",
+          "Always charge zeotropic A2L blends (R-454B, R-454A, R-454C) as a liquid to prevent fractionation"
+        ],
+        [
+          "Storage, Transport & Work Area",
+          "Store cylinders upright, <=125°F, ventilated area away from heat/open flames; maintain 80% max fill",
+          "Use non-sparking ventilation fans in confined spaces; carry Class ABC dry-chemical fire extinguisher"
+        ]
+      ],
+      "keyNote": "Never mix A2L refrigerants with A1 refrigerants (such as R-410A) in the same system or recovery cylinder. Under EPA 40 CFR Part 84 Subpart B, new residential/light-commercial AC and heat pump installations must use <700 GWP refrigerants starting Jan 1, 2026."
+    },
+    {
+      "id": "refrigerant_classifications",
+      "title": "Refrigerant Classifications, ODP, GWP & Pressure Groups",
+      "subtitle": "Chemical classes, ASHRAE 34 safety groups, IPCC AR4 GWP values, and 40 CFR 82.152 pressure tiers",
+      "section": "core",
+      "isFree": false,
+      "headers": [
+        "Refrigerant",
+        "Chemical Class",
+        "ASHRAE 34",
+        "ODP",
+        "GWP (AR4)",
+        "EPA Pressure Tier",
+        "Primary Application / 2026 Status"
+      ],
+      "rows": [
+        [
+          "R-11",
+          "CFC",
+          "A1",
+          "1.00",
+          "4,750",
+          "Low (<45 psia @ 104°F)",
+          "Legacy centrifugal chillers; production banned Jan 1, 1996"
+        ],
+        [
+          "R-12",
+          "CFC",
+          "A1",
+          "1.00",
+          "10,900",
+          "Medium (45–170 psia)",
+          "Legacy refrigerators & MVAC; production banned Jan 1, 1996"
+        ],
+        [
+          "R-22",
+          "HCFC",
+          "A1",
+          "0.055",
+          "1,810",
+          "High (170–355 psia)",
+          "Legacy AC/heat pumps; production/import banned Jan 1, 2020"
+        ],
+        [
+          "R-123",
+          "HCFC",
+          "B1",
+          "0.02",
+          "77",
+          "Low (<45 psia @ 104°F)",
+          "Low-pressure chillers; new equip banned 2020; prod ban 2030"
+        ],
+        [
+          "R-134a",
+          "HFC",
+          "A1",
+          "0.00",
+          "1,430",
+          "Medium (45–170 psia)",
+          "Chillers, med-temp refrigeration, legacy MVAC; AIM phasedown"
+        ],
+        [
+          "R-410A",
+          "HFC Blend (50/50 R-32/125)",
+          "A1",
+          "0.00",
+          "2,088",
+          "High (170–355 psia)",
+          "Legacy res/light-comm AC; new installs banned Jan 1, 2026"
+        ],
+        [
+          "R-404A",
+          "HFC Blend",
+          "A1",
+          "0.00",
+          "3,922",
+          "High (170–355 psia)",
+          "Legacy low/med-temp commercial refrigeration; phasing down"
+        ],
+        [
+          "R-407C",
+          "HFC Zeotropic Blend",
+          "A1",
+          "0.00",
+          "1,774",
+          "High (170–355 psia)",
+          "R-22 retrofit blend (~10–12°F glide); charge as liquid"
+        ],
+        [
+          "R-32",
+          "HFC (Single Component)",
+          "A2L",
+          "0.00",
+          "675",
+          "High (170–355 psia)",
+          "2025–2026 compliant res/light-comm AC & PTAC (<700 GWP)"
+        ],
+        [
+          "R-454B",
+          "HFC/HFO Blend (R-32/1234yf)",
+          "A2L",
+          "0.00",
+          "466",
+          "High (170–355 psia)",
+          "Primary R-410A replacement for 2025–2026 split AC & HP"
+        ],
+        [
+          "R-454A",
+          "HFC/HFO Blend (R-32/1234yf)",
+          "A2L",
+          "0.00",
+          "239",
+          "High (170–355 psia)",
+          "Commercial refrigeration R-404A replacement (<300 GWP)"
+        ],
+        [
+          "R-454C",
+          "HFC/HFO Blend (R-32/1234yf)",
+          "A2L",
+          "0.00",
+          "148",
+          "High (170–355 psia)",
+          "Ultra-low GWP (<150) commercial refrigeration & heat pumps"
+        ],
+        [
+          "R-1234yf",
+          "HFO (Single Component)",
+          "A2L",
+          "0.00",
+          "4",
+          "Medium (45–170 psia)",
+          "Modern MVAC & blend component for R-454 series"
+        ],
+        [
+          "R-1233zd(E)",
+          "HCFO (Single Component)",
+          "A1",
+          "0.0003",
+          "1",
+          "Low (<45 psia @ 104°F)",
+          "New low-pressure centrifugal chillers (non-flammable, low tox)"
+        ],
+        [
+          "R-514A",
+          "HFO/t-DCE Azeotrope",
+          "B1",
+          "0.00",
+          "2",
+          "Low (<45 psia @ 104°F)",
+          "New & retrofit low-pressure centrifugal chillers (R-123 alt)"
+        ],
+        [
+          "R-290 / R-600a",
+          "Hydrocarbon (Propane/Isobutane)",
+          "A3",
+          "0.00",
+          "3",
+          "High / Medium",
+          "Self-contained small appliances; SNAP exempt from venting ban"
+        ],
+        [
+          "R-717 / R-744",
+          "Ammonia / Carbon Dioxide",
+          "B2L / A1",
+          "0.00",
+          "0 / 1",
+          "High / Very High",
+          "Industrial (R-717) & transcritical supermarkets (R-744); exempt"
+        ]
+      ],
+      "keyNote": "400-series blends are zeotropic (exhibit temperature glide; must be charged as a liquid). 500-series blends are azeotropic (behave like a single component with negligible glide). EPA AIM Act allowances use IPCC AR4 GWP values."
+    },
+    {
+      "id": "type3_low_pressure_numbers",
+      "title": "Type III Low-Pressure Chiller Critical Numbers",
+      "subtitle": "Must-know pressures, temperatures, vacuum limits, and safety specs for centrifugal chillers",
+      "section": "type3",
+      "isFree": false,
+      "headers": [
+        "Parameter / Procedure",
+        "Required Value / Limit",
+        "Why It Matters on the Exam & in the Field"
+      ],
+      "rows": [
+        [
+          "Low-Pressure Definition (40 CFR 82.152)",
+          "Liquid saturation pressure <45 psia at 104°F",
+          "Includes R-11, R-123, R-113, R-245fa, R-1233zd(E), and R-514A"
+        ],
+        [
+          "Mandatory Evacuation Level (40 CFR 82.156)",
+          "25 mm Hg absolute (~29.0 in. Hg vac)",
+          "Same requirement for pre- and post-Nov 15, 1993 recovery machines"
+        ],
+        [
+          "Non-Major Repair Pressure (40 CFR 82.156)",
+          "Pressurize to <=0 psig before opening",
+          "Never use nitrogen if boiling point <=85°F (requires later purging)"
+        ],
+        [
+          "Rupture Disc Relief Setting",
+          "15 psig (standard low-pressure chiller shell)",
+          "Protects vessel from over-pressurization; vents outdoors per ASHRAE 15"
+        ],
+        [
+          "Maximum Leak-Test Pressure",
+          "10 psig (NEVER exceed 15 psig)",
+          "Exceeding 10–15 psig can blow the 15 psig rupture disc and damage shell"
+        ],
+        [
+          "Preferred Pressurization Method for Leak Test",
+          "Controlled hot water or heating blankets",
+          "Raises refrigerant vapor pressure safely to <=10 psig without adding N2"
+        ],
+        [
+          "Water-Tube Freeze Protection (Vapor Charge)",
+          "Vapor charge until sat. temp >32°F (target 36°F)",
+          "R-11 @ 36°F = ~16.9 in. Hg vac; R-123 @ 36°F = ~19.5–20 in. Hg vac"
+        ],
+        [
+          "Minimum Freeze-Prevention Precautions",
+          "Circulate chilled water OR drain water boxes",
+          "Charging liquid into deep vacuum flashes cold and ruptures water tubes"
+        ],
+        [
+          "Normal Boiling Points (1 atm)",
+          "R-123: 82.1°F | R-11: 74.9°F | R-1233zd(E): 64.9°F | R-514A: 84.4°F",
+          "Above room temp means standby chillers sit in a vacuum and pull air in"
+        ],
+        [
+          "Hydrostatic Tube Test",
+          "Isolate water box & pressurize water side",
+          "Checks for leaking evaporator/condenser water tubes before opening"
+        ],
+        [
+          "High-Efficiency Purge Unit",
+          "Removes air & moisture from condenser top",
+          "Air/non-condensables accumulate at top of condenser; excess runtime = leak"
+        ],
+        [
+          "ASHRAE 15 Machinery Room Safety",
+          "Refrigerant detector (B1: R-123/R-514A) + alarm + ventilation",
+          "R-123 & R-514A are Class B1 (higher toxicity); never rely on O2 sensor alone"
+        ]
+      ],
+      "keyNote": "After reaching 25 mm Hg absolute during recovery, monitor system pressure for several minutes—if pressure rises above 25 mm Hg absolute, trapped refrigerant is boiling out of the oil and recovery must resume."
+    },
+    {
+      "id": "key_regulatory_dates",
+      "title": "EPA Section 608 & AIM Act Key Regulatory Dates",
+      "subtitle": "Chronological timeline of Clean Air Act (40 CFR Part 82) and AIM Act (40 CFR Part 84) milestones",
+      "section": "core",
+      "isFree": false,
+      "headers": [
+        "Effective Date",
+        "Law / Regulation",
+        "Key Milestone or Requirement"
+      ],
+      "rows": [
+        [
+          "September 16, 1987",
+          "Montreal Protocol",
+          "International treaty established to phase out ozone-depleting substances (CFCs, HCFCs)"
+        ],
+        [
+          "November 15, 1990",
+          "Clean Air Act Amendments (Title VI)",
+          "Enacted Section 608 stationary refrigerant management mandate in the U.S."
+        ],
+        [
+          "July 1, 1992",
+          "40 CFR 82.154(a)",
+          "Prohibition on knowingly venting CFC and HCFC refrigerants took effect"
+        ],
+        [
+          "November 15, 1993",
+          "40 CFR 82.156 & 82.158",
+          "Stricter recovery/recycling equipment certification & Table 1 vacuum cutoff date"
+        ],
+        [
+          "November 14, 1994",
+          "40 CFR 82.161",
+          "Mandatory EPA Section 608 technician certification required to service appliances"
+        ],
+        [
+          "November 15, 1995",
+          "40 CFR 82.154(a)",
+          "Venting prohibition extended to substitute refrigerants (HFCs, HFOs unless exempt)"
+        ],
+        [
+          "December 31, 1995 (Jan 1, 1996)",
+          "Clean Air Act / Montreal Protocol",
+          "U.S. ban on production and import of virgin CFCs (R-11, R-12, R-502)"
+        ],
+        [
+          "January 1, 2010",
+          "40 CFR Part 82 Subpart A",
+          "Ban on manufacture/import of new appliances pre-charged with HCFC-22 (R-22)"
+        ],
+        [
+          "January 1, 2018",
+          "40 CFR 82.154(c)",
+          "Sales restriction extended to HFCs; small cans <=2 lb require self-sealing valves"
+        ],
+        [
+          "January 1, 2020",
+          "40 CFR Part 82 Subpart A",
+          "U.S. production/import ban on HCFC-22; ban on new equipment using HCFC-123"
+        ],
+        [
+          "December 27, 2020",
+          "AIM Act (42 U.S.C. 7675)",
+          "Authorized EPA to phase down HFCs by 85% over 15 years and regulate HFC management"
+        ],
+        [
+          "January 1, 2022 / Jan 1, 2024",
+          "40 CFR Part 84 Subpart A",
+          "HFC production/consumption phasedown steps: 10% cut (2022–2023), 40% cut (2024–2028)"
+        ],
+        [
+          "January 1, 2025",
+          "40 CFR Part 84 Subpart B",
+          "AIM Act Technology Transitions: ban on mfg./import of new res/light-comm AC & HP >=700 GWP"
+        ],
+        [
+          "January 1, 2026",
+          "40 CFR Part 84 Subparts B & C",
+          "Res/light-comm AC & HP >=700 GWP install cutoff; 15-lb leak repair rule (GWP >53); 15% virgin HFC reclaim cap; ALD for new >=1,500 lb systems"
+        ],
+        [
+          "January 1, 2027",
+          "40 CFR Part 84 Subparts B & C",
+          "ALD deadline for existing >=1,500 lb CR/IPR units (installed 2017–2025); VRF install cutoff"
+        ],
+        [
+          "January 1, 2029",
+          "40 CFR Part 84 Subparts A & C",
+          "HFC phasedown reaches 70% reduction; reclaimed HFC mandate for select refrigeration servicing"
+        ],
+        [
+          "January 1, 2030",
+          "40 CFR Part 82 Subpart A",
+          "Final U.S. production and import ban on virgin HCFC-123 (R-123)"
+        ],
+        [
+          "January 1, 2034 / Jan 1, 2036",
+          "40 CFR Part 84 Subpart A",
+          "HFC phasedown hits 80% reduction (2034) and final 85% reduction cap (15% of baseline, 2036)"
+        ]
+      ],
+      "keyNote": "Existing equipment installed prior to a phaseout or Technology Transitions date may still be legally serviced using reclaimed or stockpiled refrigerant; bans target new production, import, or new installations."
+    }
+  ]
+}
